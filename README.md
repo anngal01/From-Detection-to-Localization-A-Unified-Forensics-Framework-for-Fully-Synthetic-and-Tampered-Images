@@ -171,27 +171,25 @@ test_files/
 ```
 
 ---
-<!-- ... 
-% ## Checkpoints
 
-% Pretrained weights: <https://drive.google.com/drive/folders/1B18BmLRLUJsqxuKdwokyCGZQopshmXCQ?usp=drive_link>
+## Checkpoints
 
-% Place them in `$CKPT_DIR` (default `<repo>/ckpt`) or pass their paths directly through
+Pretrained weights: [Google Drive](https://drive.google.com/drive/folders/1nS9K0FpHQ77iOb5lL3cd9ib8AVb2PDN6?usp=drive_link)
+
+Place them in `$CKPT_DIR` (default `<repo>/ckpt`) or pass their paths directly through
 `--ckpt_cls` and `--ckpt_seg`.
--->
+
 ---
 
 ## Citation
 
 ```bibtex
-@misc{gallina2026detectionlocalizationunifiedforensics,
-      title={From Detection to Localization: A Unified Forensics Framework for Fully Synthetic and Tampered Images}, 
-      author={Annalisa Gallina and Marco Fiorucci and Marco Brigo and Federica Battisti and Lamberto Ballan},
-      year={2026},
-      eprint={2609.02640},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2609.02640}, 
+@inproceedings{gallina2026detection,
+  title={From Detection to Localization: A Unified Forensics Framework for Fully Synthetic and Tampered Images},
+  author={Gallina, Annalisa and Fiorucci, Marco and Brigo, Marco and Battisti, Federica and Ballan, Lamberto},
+  booktitle={Proceedings of the 2nd Deepfake Forensics Workshop: Detection, Attribution, Recognition, and Adversarial Challenges in the Era of AI-Generated Media},
+  pages={94--103},
+  year={2026}
 }
 ```
 
